@@ -877,6 +877,143 @@
             }
         }
         
+        /* Events: Hinweis auf kommende Termine */
+        .events__grid--single {
+            grid-template-columns: 1fr;
+        }
+
+        .events__card--teaser {
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            overflow: hidden;
+        }
+
+        .events__card--teaser:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
+        .events__card-photo {
+            position: relative;
+            min-height: 320px;
+        }
+
+        .events__card-photo img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 30%;
+            display: block;
+        }
+
+        .events__card-body {
+            padding: 3rem var(--space-md);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .events__card-body .btn {
+            margin-top: 0;
+        }
+
+        .events__card-text {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: var(--space-md);
+        }
+
+        @media (max-width: 900px) {
+            .events__card--teaser {
+                grid-template-columns: 1fr;
+            }
+
+            .events__card-photo {
+                min-height: 0;
+                aspect-ratio: 2 / 1;
+            }
+
+            .events__card-photo img {
+                object-position: center 15%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .events__card-photo {
+                aspect-ratio: 3 / 2;
+            }
+
+            .events__card-photo img {
+                object-position: center 30%;
+            }
+
+            .events__card-body {
+                padding: var(--space-md) 1.25rem;
+            }
+
+            .events__card-body .btn {
+                padding: 1rem 1.25rem;
+            }
+        }
+
+        /* Team: Guest Facilitators */
+        .team__guests {
+            max-width: 1000px;
+            margin: var(--space-lg) auto 0;
+            padding-top: var(--space-lg);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .team__guests-intro {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto var(--space-lg);
+        }
+
+        .team__guests-intro h3 {
+            margin-bottom: var(--space-sm);
+        }
+
+        .team__guests-intro p {
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        .team__guests-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-lg);
+        }
+
+        .team__guests-grid .team__member {
+            flex: 0 1 calc(50% - 2rem);
+            min-width: 0;
+        }
+
+        .team__member--guest .team__more.active .team__more-content {
+            max-height: 1600px;
+        }
+
+        .team__more-content .team__note {
+            font-style: italic;
+            color: var(--color-accent);
+            border-top: 1px solid var(--color-border);
+            padding-top: var(--space-sm);
+            margin-top: var(--space-md);
+        }
+
+        @media (max-width: 900px) {
+            .team__guests-grid .team__member {
+                flex-basis: 100%;
+            }
+        }
+
         /* Contact Section */
         .contact {
             background: var(--color-bg-dark);
@@ -1369,6 +1506,18 @@
                 
                 <div class="faq__item">
                     <button class="faq__question">
+                        <span>Is Primal Play the same as BDSM or animal play?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            No. The name is also used in the BDSM scene, where it means something different. The format we offer was co-developed by Buster Rådvik (more under "Where does the format come from?"). It is not BDSM, and it is not about portraying a particular animal – even if primal impulses sometimes show up in the play.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item">
+                    <button class="faq__question">
                         <span>What if I feel unsafe?</span>
                         <span class="faq__icon">+</span>
                     </button>
@@ -1554,6 +1703,67 @@
                     </div>
                 </div>
             </div>
+
+            <div class="team__guests">
+                <div class="team__guests-intro">
+                    <h3>Guest Facilitators</h3>
+                    <p>
+                        Every now and then, people from our network support us at our workshops. We love having them with us.
+                    </p>
+                </div>
+                <div class="team__guests-grid">
+                    <div class="team__member team__member--guest">
+                        <div class="team__photo">
+                            <img src="charlotte.jpg" alt="Charlotte" loading="lazy">
+                        </div>
+                        <h3>Charlotte</h3>
+                        <p>
+                            Let’s make true aliveness the new indicator for wealth.
+                        </p>
+                        <div class="team__more">
+                            <button class="team__more-btn">
+                                Learn more <span class="icon">▼</span>
+                            </button>
+                            <div class="team__more-content">
+                                <p>
+                                    As Bill O’Brien puts it: the success of an intervention depends on the interior condition of the intervener. I’ve experienced many inspiring spaces for change – and still, others and I were often left with emptiness and overwhelm. In the Intimacy Training, I learned to welcome and shift emotions in a way that sets free energy and aliveness. Today, I feel ready to hold others through grief, anger, fear, happiness and shame.
+                                </p>
+                                <p>
+                                    Inner work doesn’t lead society anywhere meaningful if we don’t also change the systems that shape us. And outer change stays meaningless if we don’t also change the source we act from. That’s why I weave nature connectedness and somatic practice into team workshops – for collaboration, vision and sustainability.
+                                </p>
+                                <p class="team__note">
+                                    We know Charlotte from the Intimacy Training; she lives in Berlin. While the training was still going on, she encouraged us to offer workshops in Cologne – and got everything rolling.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team__member team__member--guest">
+                        <div class="team__photo">
+                            <img src="alexander.jpg" alt="Alexander" loading="lazy">
+                        </div>
+                        <h3>Alexander</h3>
+                        <p>
+                            For over 10 years, I’ve been accompanying individuals and teams in their personal development.
+                        </p>
+                        <div class="team__more">
+                            <button class="team__more-btn">
+                                Learn more <span class="icon">▼</span>
+                            </button>
+                            <div class="team__more-content">
+                                <p>
+                                    My approach is body- and resource-oriented – I’m convinced that the body is an important source of change, not just the mind. My work has been shaped by systemic and trauma-therapeutic methods, especially the Hakomi Method and energetic work after Rainer Strücker.
+                                </p>
+                                <p>
+                                    What drives me: supporting people in recognizing what is already within them.
+                                </p>
+                                <p class="team__note">
+                                    We know Alexander from the Intimacy Training; he lives in Berlin. His experience in holding space and his input enrich our work again and again.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1561,17 +1771,24 @@
     <section class="events" id="events">
         <div class="container">
             <div class="events__intro">
-                <h2>Workshops 2026</h2>
+                <h2>Workshops 2027</h2>
                 <p>
-                    Primal Play evenings in Cologne – find our next workshops
+                    Primal Play evenings in Cologne – there’s more to come
                 </p>
             </div>
-            <div class="events__grid">
-                <div class="events__card">
-                    <div class="events__card-date">November 22</div>
-                    <div class="events__card-day">Sunday</div>
-                    <div class="events__card-time">4:30 – 8:00 PM</div>
-                    <a href="https://rausgegangen.de/events/primal-play-raum-fur-lebendige-verbindung-0/" class="btn">Tickets</a>
+            <div class="events__grid events__grid--single">
+                <div class="events__card events__card--teaser">
+                    <div class="events__card-photo">
+                        <img src="team.jpg" alt="Charlotte, Alexander, Michelle and Manuel together" loading="lazy">
+                    </div>
+                    <div class="events__card-body">
+                        <div class="events__card-date">New dates coming soon</div>
+                        <div class="events__card-day">2027 in the making</div>
+                        <p class="events__card-text">
+                            We’re planning the new year right now – with more spaces to arrive in your body and in true connection. You’ll find the first dates for 2027 here soon. Want to know as soon as we’re ready? Drop us a line.
+                        </p>
+                        <a href="#contact" class="btn">Stay in the loop</a>
+                    </div>
                 </div>
             </div>
             <div class="events__location">
